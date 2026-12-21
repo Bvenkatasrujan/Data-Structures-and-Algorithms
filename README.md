@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Prefix Sum
 |  |
 | ------- |
