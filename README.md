@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1470-shuffle-the-array) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Backtracking
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Prefix Sum
 |  |
 | ------- |
