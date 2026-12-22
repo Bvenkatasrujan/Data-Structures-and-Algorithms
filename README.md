@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
+| [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
 ## String
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
 ## Backtracking
 |  |
 | ------- |
