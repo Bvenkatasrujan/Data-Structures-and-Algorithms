@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1470-shuffle-the-array) |
+| [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Backtracking
@@ -114,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
