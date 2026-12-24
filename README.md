@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 ## Prefix Sum
@@ -128,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
