@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
@@ -152,4 +153,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
