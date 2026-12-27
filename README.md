@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3894-traffic-signal-color](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0414-third-maximum-number) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3842-toggle-light-bulbs](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0229-majority-element-ii) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -122,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0680-valid-palindrome-ii) |
+| [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## String Matching
 |  |
 | ------- |
