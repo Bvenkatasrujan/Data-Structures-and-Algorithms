@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0238-product-of-array-except-self) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
