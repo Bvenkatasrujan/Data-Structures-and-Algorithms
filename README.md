@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0485-max-consecutive-ones) |
+| [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 | [1470-shuffle-the-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1470-shuffle-the-array) |
 | [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0392-is-subsequence) |
+| [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 ## Math
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
+| [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3894-traffic-signal-color](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3894-traffic-signal-color) |
@@ -175,4 +178,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0002-add-two-numbers) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
