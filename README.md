@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
