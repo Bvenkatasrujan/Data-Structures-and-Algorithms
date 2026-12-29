@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Math
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -190,4 +193,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
