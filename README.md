@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
+| [0525-contiguous-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0525-contiguous-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0485-max-consecutive-ones) |
+| [0525-contiguous-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0525-contiguous-array) |
 | [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 | [1470-shuffle-the-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1470-shuffle-the-array) |
 | [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0238-product-of-array-except-self) |
+| [0525-contiguous-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0525-contiguous-array) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
