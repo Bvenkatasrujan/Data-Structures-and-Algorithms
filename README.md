@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3842-toggle-light-bulbs](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3945-digit-frequency-score) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 | [1980-find-unique-binary-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1980-find-unique-binary-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3668-restore-finishing-order](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3668-restore-finishing-order) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3894-traffic-signal-color](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3945-digit-frequency-score) |
