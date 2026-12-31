@@ -227,4 +227,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0175-combine-two-tables) |
+| [3465-find-products-with-valid-serial-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3465-find-products-with-valid-serial-numbers) |
 <!---LeetCode Topics End-->
