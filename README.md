@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0278-first-bad-version) |
 ## Brainteaser
 |  |
 | ------- |
@@ -234,4 +235,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0175-combine-two-tables) |
 | [1693-daily-leads-and-partners](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1693-daily-leads-and-partners) |
 | [3465-find-products-with-valid-serial-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3465-find-products-with-valid-serial-numbers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
