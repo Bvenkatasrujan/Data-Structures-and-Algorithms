@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3794-reverse-string-prefix](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0680-valid-palindrome-ii) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3794-reverse-string-prefix](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3794-reverse-string-prefix) |
 ## Divide and Conquer
 |  |
 | ------- |
