@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0412-fizz-buzz) |
 | [0680-valid-palindrome-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0796-rotate-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
+| [0412-fizz-buzz](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0412-fizz-buzz) |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0877-stone-game) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/1920-build-array-from-permutation) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3842-toggle-light-bulbs](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3842-toggle-light-bulbs) |
