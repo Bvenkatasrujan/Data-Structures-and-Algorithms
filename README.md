@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0412-fizz-buzz) |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/Bvenkatasrujan/Data-Structures-and-Algorithms/tree/master/0231-power-of-two) |
 ## Minimax
 |  |
 | ------- |
